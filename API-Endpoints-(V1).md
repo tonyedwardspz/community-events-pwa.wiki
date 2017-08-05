@@ -10,8 +10,6 @@ Returns a JSON object containing three arrays of objects. The arrays contain:
 * Organisations
 * Venues
 
-# API Endpoints (V1)
-
 Events are linked to venues and organisations through a foreign key relationship.
 
 ## Upcoming events
