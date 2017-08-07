@@ -14,7 +14,7 @@ Events are linked to venues and organisations through a foreign key relationship
 
 ## Upcoming events
 
-`http://community-events-pwa.herokuapp.com/api/v1/upcoming-events`
+`https://community-events-pwa.herokuapp.com/api/v1/upcoming-events`
 
 Returns an array of JSON objects representing events. Each event object contains:
 
