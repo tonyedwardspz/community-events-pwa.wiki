@@ -26,3 +26,4 @@ Returns an array of JSON objects representing events. Each event object contains
 * organiser
 * venueName
 * venueAddress
+* geographic
